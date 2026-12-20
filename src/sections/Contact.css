@@ -43,6 +43,7 @@
 .contact-layer-40 { height: 279px; position: relative; width: 167px; }
 .contact-layer-41 { position: absolute; inset: 0; max-width: none; object-fit: cover; pointer-events: none; width: 100%; height: 100%; }
 .contact-layer-42 { position: absolute; height: 96px; left: 600px; top: 591px; width: 130px; }
+.contact-mobile-heading { display: none; }
 .contact-layer-43 { position: absolute; inset: -0.78% -0.58% -1.13% -0.58%; }
 .contact-layer-44 { display: block; max-width: none; width: 100%; height: 100%; }
 .contact-layer-45 { position: absolute; left: 0; width: 19px; height: 19px; top: 817px; }

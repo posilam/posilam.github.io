@@ -27,6 +27,11 @@ export function Contact() {
         <p className="contact-layer-3" data-node-id="1096:17897">
           НЕ СТРАШНО НАЧАТЬ
         </p>
+        <h2 className="contact-mobile-heading">
+          МЫ ПОМОЖЕМ НАЙТИ СПОРТ<br />
+          С КОТОРОГО<br />
+          НЕ СТРАШНО НАЧАТЬ
+        </h2>
         <ContactPhotoWheel>
           <div className="contact-layer-4" data-node-id="1096:17898">
             <img alt="" loading="lazy" className="contact-layer-5" src={imgRectangle25} />

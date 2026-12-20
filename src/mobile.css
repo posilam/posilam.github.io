@@ -214,11 +214,12 @@
     left: calc(var(--gutter) + 62px);
     translate: 0 clamp(-78.4px, -14vw, 0px);
   }
-  #kontakt :is(.contact-layer-1,.contact-layer-2,.contact-layer-3) { position: relative; inset: auto; width: auto; text-align: center; white-space: normal; font-size: clamp(21px, 6.45vw, 32px); line-height: 1.2; }
-  #kontakt :is(.contact-layer-1,.contact-layer-2,.contact-layer-3) { translate: 0 -36px; }
-  #kontakt .contact-layer-2, #kontakt .contact-layer-3 { display: inline; }
-  #kontakt .contact-layer-2::after { content: " "; white-space: pre-wrap; }
-  #kontakt .contact-layer-3 { white-space: nowrap; }
+  #kontakt :is(.contact-layer-1,.contact-layer-2,.contact-layer-3) { display: none; }
+  #kontakt .contact-mobile-heading {
+    display: block; position: relative; margin: 0; translate: 0 -36px;
+    font: 300 clamp(21px, 6.45vw, 32px)/1.2 var(--mono);
+    text-align: center; white-space: nowrap;
+  }
   #kontakt { text-align: center; }
   #kontakt .contact-layer-45 { display: none; }
   #kontakt > .application-form { left: auto; width: 100%; margin-top: -12px; font-size: 16px; text-align: left; }
