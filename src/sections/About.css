@@ -1,0 +1,57 @@
+#o-nas { --section-left: 0px; --section-width: 1440px; height: 1154px; margin-bottom: 40px; }
+.about-layer-1 { word-break: break-word; position: absolute; font-family: var(--mono); font-weight: 400; line-height: normal; left: 489px; font-style: normal; color: #1a1a1a; font-size: 50px; top: 55px; letter-spacing: -1.5px; text-transform: uppercase; white-space: nowrap; }
+.about-layer-2 { word-break: break-word; position: absolute; font-family: var(--mono); font-weight: 400; line-height: normal; left: 629px; font-style: normal; color: #1a1a1a; font-size: 50px; top: 106px; letter-spacing: -1.5px; text-transform: uppercase; white-space: nowrap; }
+.about-layer-3 { word-break: break-word; position: absolute; font-family: var(--mono); font-weight: 400; line-height: normal; left: 492px; font-style: normal; color: #1a1a1a; font-size: 50px; top: 157px; letter-spacing: -1.5px; text-transform: uppercase; white-space: nowrap; }
+.about-layer-4 { word-break: break-word; position: absolute; font-family: var(--mono); font-weight: 400; line-height: normal; left: 492px; font-style: normal; color: #1a1a1a; font-size: 22px; text-wrap: pretty; top: 273px; letter-spacing: -0.66px; text-transform: uppercase; width: 448px; }
+.about-layer-5 { word-break: break-word; position: absolute; font-family: var(--mono); font-weight: 400; line-height: normal; left: 595px; font-style: normal; color: #1a1a1a; font-size: 18px; text-wrap: pretty; top: 381px; letter-spacing: -0.54px; width: 345px; }
+.about-layer-6 { word-break: break-word; position: absolute; font-family: var(--mono); font-weight: 400; line-height: normal; left: 39px; font-style: normal; color: #1a1a1a; font-size: 18px; text-align: justify; text-wrap: pretty; top: 52px; letter-spacing: -0.54px; white-space: nowrap; }
+.about-layer-7 { word-break: break-word; position: absolute; font-family: var(--mono); font-weight: 400; line-height: normal; left: 55px; font-style: normal; color: #1a1a1a; font-size: 18px; text-align: justify; text-wrap: pretty; top: 64px; letter-spacing: -0.54px; white-space: nowrap; }
+.about-layer-8 { word-break: break-word; position: absolute; align-content: stretch; display: flex; flex-direction: column; font-family: var(--mono); font-weight: 400; gap: 10px; align-items: flex-start; line-height: normal; left: 595px; font-style: normal; color: #1a1a1a; text-align: justify; text-wrap: pretty; top: 952px; width: 448px; }
+.about-layer-9 { min-width: 100%; position: relative; flex-shrink: 0; font-size: 22px; letter-spacing: -0.66px; text-transform: uppercase; width: min-content; }
+.about-layer-10 { position: relative; flex-shrink: 0; font-size: 18px; letter-spacing: -0.54px; width: 323px; }
+.about-layer-11 { word-break: break-word; position: absolute; font-family: var(--mono); font-weight: 400; line-height: normal; left: 720px; font-style: normal; color: #1a1a1a; font-size: 50px; top: 208px; letter-spacing: -1.5px; text-transform: uppercase; white-space: nowrap; }
+.about-layer-12 { translate: -50% 0; position: absolute; height: 353px; left: calc(50% + 0.5px); top: 589px; width: 461px; }
+.about-layer-13 { position: absolute; inset: 0; max-width: none; object-fit: cover; pointer-events: none; width: 100%; height: 100%; }
+.about-layer-14 { position: absolute; height: 215px; left: 39px; top: 589px; width: 248px; }
+.about-layer-15 { position: absolute; inset: 0; max-width: none; object-fit: cover; pointer-events: none; width: 100%; height: 100%; }
+.about-layer-16 { position: absolute; height: 188px; left: 1152px; top: 589px; width: 253px; }
+.about-layer-17 { position: absolute; inset: 0; max-width: none; object-fit: cover; pointer-events: none; width: 100%; height: 100%; }
+.about-layer-20 { position: absolute; height: 84px; left: 803px; top: 615px; width: 81px; }
+.about-layer-21 { position: absolute; inset: -0.6% -0.62%; }
+.about-layer-22 { display: block; max-width: none; width: 100%; height: 100%; }
+.about-layer-23 { position: absolute; height: 84px; left: 848px; top: 609px; width: 44px; }
+.about-layer-24 { position: absolute; inset: -0.6% -1.14%; }
+.about-layer-25 { display: block; max-width: none; width: 100%; height: 100%; }
+.about-layer-26 { position: absolute; height: 93px; left: 689px; top: 550px; width: 172px; }
+.about-layer-27 { position: absolute; inset: -0.54% -0.29%; }
+.about-layer-28 { display: block; max-width: none; width: 100%; height: 100%; }
+.about-layer-29 { position: absolute; height: 48px; left: 532px; top: 791px; width: 78px; }
+.about-layer-30 { position: absolute; inset: -1.04% -0.64%; }
+.about-layer-31 { display: block; max-width: none; width: 100%; height: 100%; }
+.about-layer-32 { position: absolute; height: 24px; left: 587px; top: 794px; width: 42px; }
+.about-layer-33 { position: absolute; inset: -2.08% -1.19%; }
+.about-layer-34 { display: block; max-width: none; width: 100%; height: 100%; }
+.about-layer-35 { position: absolute; height: 31px; left: 580px; top: 770px; width: 36px; }
+.about-layer-36 { position: absolute; inset: -1.61% -1.39%; }
+.about-layer-37 { display: block; max-width: none; width: 100%; height: 100%; }
+
+@media (prefers-reduced-motion: no-preference) {
+  #o-nas { --intro-distance: 32px; }
+  [data-intro-line] { --intro-x: calc(-1 * var(--intro-distance)); --intro-y: 0px; }
+  [data-intro-line="1"], [data-intro-line="3"] { --intro-x: var(--intro-distance); }
+  [data-intro-line="4"], [data-intro-line="5"] { --intro-x: 0px; --intro-y: 15px; }
+  #o-nas[data-intro="waiting"] [data-intro-line] { opacity: 0; }
+  #o-nas[data-intro="shown"] [data-intro-line] {
+    animation: about-intro 750ms cubic-bezier(.22,.7,.25,1) var(--intro-delay, 0ms) both;
+  }
+  [data-intro-line="1"] { --intro-delay: 100ms; }
+  [data-intro-line="2"] { --intro-delay: 200ms; }
+  [data-intro-line="3"] { --intro-delay: 300ms; }
+  [data-intro-line="4"] { --intro-delay: 440ms; }
+  [data-intro-line="5"] { --intro-delay: 540ms; }
+  @media (max-width: 900px) { #o-nas { --intro-distance: 16px; } }
+}
+@keyframes about-intro {
+  from { opacity: 0; transform: translate(var(--intro-x), var(--intro-y)); }
+  to { opacity: 1; transform: translate(0, 0); }
+}

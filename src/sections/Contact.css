@@ -1,0 +1,134 @@
+#kontakt { --section-left: 0px; --section-width: 1449px; min-height: 1053px; padding: 696px 0 20px; margin-bottom: 195px; }
+.contact-layer-1 { word-break: break-word; position: absolute; font-family: var(--mono); font-weight: 300; line-height: normal; left: calc(50% - 346.5px); font-style: normal; font-size: 50px; color: #000; top: 500px; white-space: nowrap; }
+.contact-layer-2 { word-break: break-word; position: absolute; font-family: var(--mono); font-weight: 300; line-height: normal; left: 261px; font-style: normal; font-size: 50px; color: #000; top: 582px; white-space: nowrap; }
+.contact-layer-3 { word-break: break-word; position: absolute; font-family: var(--mono); font-weight: 300; line-height: normal; left: 755px; font-style: normal; font-size: 50px; color: #000; top: 582px; white-space: nowrap; }
+.contact-layer-4 { position: absolute; height: 279px; left: 642px; top: 51px; width: 167px; }
+.contact-layer-5 { position: absolute; inset: 0; max-width: none; object-fit: cover; pointer-events: none; width: 100%; height: 100%; }
+.contact-layer-6 { position: absolute; display: flex; height: 312.716px; align-items: center; justify-content: center; left: 851.79px; top: 61px; width: 233.52px; }
+.contact-layer-7 { flex: none; rotate: 15deg; }
+.contact-layer-8 { height: 279px; position: relative; width: 167px; }
+.contact-layer-9 { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.contact-layer-10 { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.contact-layer-11 { position: absolute; display: flex; height: 312.716px; align-items: center; justify-content: center; left: 364.69px; top: 71px; width: 233.52px; }
+.contact-layer-12 { scale: 1 -1; flex: none; rotate: 165deg; }
+.contact-layer-13 { height: 279px; position: relative; width: 167px; }
+.contact-layer-13 { overflow: hidden; }
+.contact-layer-14 { position: absolute; height: 165.43%; left: -72.14%; max-width: none; top: -18.37%; width: 184.25%; pointer-events: none; }
+.contact-layer-15 { position: absolute; display: flex; height: 325.121px; align-items: center; justify-content: center; left: 1054.5px; top: 144px; width: 284.126px; }
+.contact-layer-16 { flex: none; rotate: 30deg; }
+.contact-layer-17 { height: 279px; position: relative; width: 167px; }
+.contact-layer-18 { position: absolute; inset: 0; max-width: none; object-fit: cover; pointer-events: none; width: 100%; height: 100%; }
+.contact-layer-19 { position: absolute; display: flex; height: 325.121px; align-items: center; justify-content: center; left: 111.37px; top: 154px; width: 284.126px; }
+.contact-layer-20 { scale: 1 -1; flex: none; rotate: 150deg; }
+.contact-layer-21 { height: 279px; position: relative; width: 167px; }
+.contact-layer-22 { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.contact-layer-23 { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.contact-layer-24 { position: absolute; display: flex; align-items: center; justify-content: center; left: 1236.72px; width: 315.37px; height: 315.37px; top: 293px; }
+.contact-layer-25 { flex: none; rotate: 45deg; }
+.contact-layer-26 { height: 279px; position: relative; width: 167px; }
+.contact-layer-26 { overflow: hidden; }
+.contact-layer-27 { position: absolute; height: 189.93%; left: -40.47%; max-width: none; top: -21.9%; width: 211.54%; pointer-events: none; }
+.contact-layer-28 { position: absolute; display: flex; align-items: center; justify-content: center; left: -101.09px; width: 315.37px; height: 315.37px; top: 303px; }
+.contact-layer-29 { scale: 1 -1; flex: none; rotate: 135deg; }
+.contact-layer-30 { height: 279px; position: relative; width: 167px; }
+.contact-layer-31 { position: absolute; inset: 0; max-width: none; object-fit: cover; pointer-events: none; width: 100%; height: 100%; }
+.contact-layer-32 { position: absolute; display: flex; height: 284.126px; align-items: center; justify-content: center; left: 1384.38px; top: 500px; width: 325.121px; }
+.contact-layer-33 { flex: none; rotate: 60deg; }
+.contact-layer-34 { height: 279px; position: relative; width: 167px; }
+.contact-layer-35 { position: absolute; inset: 0; pointer-events: none; }
+.contact-layer-36 { position: absolute; background: #d9d9d9; inset: 0; }
+.contact-layer-37 { position: absolute; max-width: none; object-fit: cover; width: 100%; height: 100%; }
+.contact-layer-38 { position: absolute; display: flex; height: 284.126px; align-items: center; justify-content: center; left: -258.5px; top: 510px; width: 325.121px; }
+.contact-layer-39 { scale: 1 -1; flex: none; rotate: 120deg; }
+.contact-layer-40 { height: 279px; position: relative; width: 167px; }
+.contact-layer-41 { position: absolute; inset: 0; max-width: none; object-fit: cover; pointer-events: none; width: 100%; height: 100%; }
+.contact-layer-42 { position: absolute; height: 96px; left: 600px; top: 591px; width: 130px; }
+.contact-layer-43 { position: absolute; inset: -0.78% -0.58% -1.13% -0.58%; }
+.contact-layer-44 { display: block; max-width: none; width: 100%; height: 100%; }
+.contact-layer-45 { position: absolute; left: 0; width: 19px; height: 19px; top: 817px; }
+.contact-layer-46 { position: absolute; display: block; inset: 0; max-width: none; width: 100%; height: 100%; }
+
+.contact-arrow-motion { display: none; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .contact-arrow-static { display: none; }
+
+  .contact-arrow-motion {
+    display: inline;
+    animation: contact-arrow-fade 3.7s linear infinite paused;
+  }
+
+  .contact-arrow-motion path {
+    stroke-dasharray: 1;
+    stroke-dashoffset: 1;
+    animation-duration: 3.7s;
+    animation-iteration-count: infinite;
+    animation-play-state: paused;
+  }
+
+  .contact-arrow-shaft { animation-name: contact-arrow-shaft; }
+  .contact-arrow-tip { animation-name: contact-arrow-tip; }
+
+  .contact-arrow[data-visible="true"] .contact-arrow-motion,
+  .contact-arrow[data-visible="true"] .contact-arrow-motion path {
+    animation-play-state: running;
+  }
+}
+
+/* 1.55 s shaft + 0.25 s tip, then 1.5 s hold and 0.4 s fade. */
+@keyframes contact-arrow-shaft {
+  from { stroke-dashoffset: 1; animation-timing-function: cubic-bezier(.39, .03, .34, 1); }
+  41.892%, to { stroke-dashoffset: 0; }
+}
+
+@keyframes contact-arrow-tip {
+  0%, 41.892% { stroke-dashoffset: 1; visibility: hidden; }
+  41.893% { stroke-dashoffset: 1; visibility: visible; animation-timing-function: cubic-bezier(.25, .08, .45, 1); }
+  48.649%, to { stroke-dashoffset: 0; visibility: visible; }
+}
+
+@keyframes contact-arrow-fade {
+  0%, 89.189% { opacity: 1; animation-timing-function: ease-in-out; }
+  to { opacity: 0; }
+}
+
+.contact-wheel {
+  /* Common circle centre fitted to the centres of the original photo tiles. */
+  --wheel-origin: 730.8px 1159px;
+}
+
+.contact-wheel {
+  position: absolute;
+  inset: 0;
+  transform-origin: var(--wheel-origin);
+}
+
+/* Identical radial positions keep all 24 cards evenly spaced at every phase. */
+.contact-wheel-slot {
+  position: absolute; left: 730.8px; top: 1159px; width: 0; height: 0;
+  transform-origin: 0 0;
+}
+.contact-wheel-slot > div {
+  position: absolute; left: -83.5px; top: -1108.5px; width: 167px; height: 279px;
+}
+.contact-wheel-slot > div > :is(.contact-layer-7,.contact-layer-12,.contact-layer-16,.contact-layer-20,.contact-layer-25,.contact-layer-29,.contact-layer-33,.contact-layer-39) {
+  rotate: none; scale: none;
+}
+.contact-wheel-slot :is(.contact-layer-12,.contact-layer-20,.contact-layer-29,.contact-layer-39) { scale: -1 1; }
+.contact-wheel-repeat { display: none; }
+
+@media (prefers-reduced-motion: no-preference) {
+  #kontakt .contact-arc {
+    bottom: auto;
+    height: 790px;
+    overflow: clip;
+  }
+
+  .contact-wheel-repeat { display: block; }
+  .contact-wheel { animation: contact-wheel-turn 72s linear infinite paused; }
+  .contact-wheel[data-visible="true"] { animation-play-state: running; }
+}
+
+@keyframes contact-wheel-turn {
+  to { transform: rotate(-1turn); }
+}

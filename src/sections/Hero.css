@@ -1,0 +1,94 @@
+#nachalo { --section-left: 0px; --section-width: 100%; height: 100svh; margin-bottom: 25px; }
+.hero-layer-1 { position: absolute; height: 430.5px; left: 956px; top: 303px; width: 286px; }
+.hero-layer-2 { position: absolute; inset: 0 -0.1% 0 -0.16%; }
+.hero-layer-3 { display: block; max-width: none; width: 100%; height: 100%; }
+.hero-layer-4 { position: absolute; display: flex; height: 229.5px; align-items: center; justify-content: center; left: 527.5px; top: 536.5px; width: 284px; }
+.hero-layer-5 { scale: 1 -1; flex: none; }
+.hero-layer-6 { height: 229.5px; position: relative; width: 284px; }
+.hero-layer-7 { position: absolute; inset: -0.17% -0.11%; }
+.hero-layer-8 { display: block; max-width: none; width: 100%; height: 100%; }
+.hero-layer-9 { word-break: break-word; position: absolute; font-family: var(--mono); font-weight: 400; line-height: normal; left: 34px; font-style: normal; color: #1a1a1a; font-size: 23.556px; top: 25px; letter-spacing: -1.1778px; text-transform: uppercase; white-space: nowrap; }
+.hero-layer-10 { position: absolute; height: 0; left: 23px; top: 70px; width: 1405px; }
+.hero-layer-11 { position: absolute; inset: -0.5px 0; }
+.hero-layer-12 { display: block; max-width: none; width: 100%; height: 100%; }
+.hero-layer-16 { position: absolute; height: 146.992px; left: 347.14px; top: 156.77px; width: 62.398px; }
+.hero-layer-17 { word-break: break-word; position: absolute; font-family: var(--mono); font-weight: 400; line-height: normal; left: 42px; font-style: normal; color: #1a1a1a; font-size: 16px; top: 633px; letter-spacing: -0.8px; width: 278px; white-space: pre-wrap; }
+.hero-layer-18 { word-break: break-word; position: absolute; font-family: var(--mono); font-weight: 400; line-height: normal; left: 56px; font-style: normal; color: #1a1a1a; font-size: 16px; top: 186px; letter-spacing: -0.8px; text-transform: uppercase; white-space: nowrap; }
+.hero-layer-19 { word-break: break-word; position: absolute; font-family: var(--mono); font-weight: 400; height: 23px; line-height: normal; left: 104px; font-style: normal; color: #1a1a1a; font-size: 16px; top: 207px; letter-spacing: -0.8px; text-transform: uppercase; width: 49px; }
+.hero-layer-20 { word-break: break-word; position: absolute; font-family: var(--mono); font-weight: 400; line-height: normal; left: 355px; font-style: normal; color: #1a1a1a; font-size: 16px; top: 488px; letter-spacing: -0.8px; text-transform: uppercase; white-space: nowrap; }
+.hero-layer-21 { word-break: break-word; position: absolute; font-family: var(--mono); font-weight: 400; line-height: normal; left: 422px; font-style: normal; color: #1a1a1a; font-size: 16px; top: 515px; letter-spacing: -0.8px; text-transform: uppercase; white-space: nowrap; }
+.hero-layer-22 { word-break: break-word; position: absolute; font-family: var(--mono); font-weight: 400; line-height: normal; left: 822px; font-style: normal; color: #1a1a1a; font-size: 16px; top: 768px; letter-spacing: -0.8px; text-transform: uppercase; white-space: nowrap; }
+.hero-layer-23 { word-break: break-word; position: absolute; font-family: var(--mono); font-weight: 400; line-height: normal; left: 871px; font-style: normal; color: #1a1a1a; font-size: 16px; top: 745px; letter-spacing: -0.8px; text-transform: uppercase; white-space: nowrap; }
+.hero-layer-24 { word-break: break-word; position: absolute; font-family: var(--mono); font-weight: 400; line-height: normal; left: 1273px; font-style: normal; color: #1a1a1a; font-size: 16px; top: 298px; letter-spacing: -0.8px; text-transform: uppercase; white-space: nowrap; }
+.hero-layer-25 { position: absolute; display: flex; height: 240.066px; align-items: center; justify-content: center; left: 155px; top: 236px; width: 235.613px; }
+.hero-layer-26 { flex: none; rotate: 95.97deg; }
+.hero-layer-27 { height: 214px; position: relative; width: 219px; }
+.hero-layer-28 { position: absolute; inset: -0.23%; }
+.hero-layer-29 { display: block; max-width: none; width: 100%; height: 100%; }
+
+.hero-visual { position: absolute; inset: 0; pointer-events: none; }
+
+@media (min-width: 901px) {
+  #nachalo {
+    min-height: 460px;
+    overflow: clip visible;
+    --athlete-clearance: 2px;
+    --hero-height: max(460px, 100svh);
+    --athlete-width: calc(1.055 * min(91vw, (100vw - 365px) / .91, (var(--hero-height) - 87px) * 1.2917, 1650px));
+    --athlete-left: clamp(12px, max(55vw - .385 * var(--athlete-width), 332px - .1 * var(--athlete-width)), 100vw - .91 * var(--athlete-width) - 12px);
+    --athlete-anchor-x: calc(var(--athlete-left) + .385 * var(--athlete-width));
+    --athlete-anchor-y: calc(var(--hero-height) * .5 + 27.5px);
+    /* Preserve the responsive sizing reference and scale around the existing anchor. */
+    --athlete-previous-width: min(
+      1.15 * var(--athlete-width),
+      (var(--athlete-anchor-x) - 8px) / .357,
+      (100vw - var(--athlete-anchor-x) - 8px) / .525,
+      (var(--athlete-anchor-y) - 8px) / .377,
+      (var(--hero-height) - var(--athlete-anchor-y) - 8px) / .363
+    );
+    --athlete-reference-width: min(
+      2 * var(--athlete-previous-width),
+      (var(--athlete-anchor-x) - var(--athlete-clearance)) / .357,
+      (100vw - var(--athlete-anchor-x) - var(--athlete-clearance)) / .525,
+      (var(--athlete-anchor-y) - var(--athlete-clearance)) / .377,
+      (var(--hero-height) - var(--athlete-anchor-y) - var(--athlete-clearance)) / .363
+    );
+  }
+  #nachalo .main-navigation { left: 33.472%; right: 20px; width: auto; }
+  #nachalo .hero-layer-10 { right: 12px; width: auto; }
+  #nachalo .hero-layer-17 { top: auto; bottom: 150px; z-index: 2; }
+  #nachalo .hero-cta { top: auto; bottom: 84px; }
+
+  #nachalo .hero-athlete {
+    width: var(--athlete-width);
+    height: auto;
+    left: var(--athlete-left);
+    top: calc(var(--athlete-anchor-y) - .3871 * var(--athlete-width));
+    transform-origin: 38.5% 50%;
+    scale: calc(1.4 * var(--athlete-reference-width) / var(--athlete-width));
+  }
+
+  #nachalo :is(.hero-layer-18,.hero-layer-19,.hero-layer-20,.hero-layer-21,.hero-layer-22,.hero-layer-23,.hero-layer-24) { z-index: 2; }
+  .hero-layer-18 { left: 3.89%; top: 20%; }
+  .hero-layer-19 { left: 7.22%; top: 22.26%; }
+  .hero-layer-20 { left: 24.65%; top: 52.47%; }
+  .hero-layer-21 { left: 29.31%; top: 55.38%; }
+  .hero-layer-22 { left: 57.08%; top: 82.58%; }
+  .hero-layer-23 { left: 60.49%; top: 80.11%; }
+  .hero-layer-24 { left: 88.4%; top: 32.04%; }
+  .hero-layer-1 { left: 66.39%; top: 32.58%; width: 19.86%; height: 46.29%; }
+  .hero-layer-4 { left: 36.63%; top: 57.69%; width: 19.72%; height: 24.68%; }
+  .hero-layer-5, .hero-layer-6 { width: 100%; height: 100%; }
+  .hero-layer-25 { left: 10.76%; top: 25.38%; width: 16.36%; height: 25.81%; }
+  .hero-layer-26 { width: 100%; height: 100%; }
+  .hero-layer-27 { width: 100%; height: 100%; }
+}
+
+@media (901px <= width <= 1100px) {
+  #nachalo { --athlete-clearance: 8px; }
+}
+
+@media (min-width: 901px) and (max-height: 600px) {
+  #nachalo .hero-layer-17 { bottom: 94px; }
+  #nachalo .hero-cta { bottom: 28px; }
+}

@@ -1,0 +1,26 @@
+#preimushchestva { --section-left: -4px; --section-width: 1440px; height: 969px; margin-bottom: 40px; }
+.benefits-layer-1 { height: 796px; position: relative; flex-shrink: 0; width: 100%; }
+.benefits-layer-2 { translate: -50% 0; position: absolute; left: calc(50% + 4.5px); width: 796px; height: 796px; top: 0; }
+.benefits-layer-3 { position: absolute; display: block; inset: 0; max-width: none; width: 100%; height: 100%; }
+.benefits-layer-4 { translate: -50% 0; word-break: break-word; position: absolute; font-family: var(--mono); font-weight: 300; line-height: normal; left: calc(50% + 4.5px); font-style: normal; font-size: 110.249px; color: #000; text-align: center; top: 194px; width: 1294px; }
+.benefits-layer-5 { position: absolute; background: var(--green,#55863d); align-content: stretch; display: flex; height: 43px; align-items: center; justify-content: center; left: 64px; padding-inline: 24px; padding-block: 8px; border-radius: 18835.615px; top: 674px; }
+.benefits-layer-6 { word-break: break-word; display: flex; flex-direction: column; font-family: var(--mono); font-weight: 400; justify-content: center; line-height: 0; font-style: normal; position: relative; flex-shrink: 0; font-size: 22px; color: #fff; text-transform: uppercase; white-space: nowrap; }
+.benefits-layer-7 { line-height: 41.438px; }
+.benefits-layer-8 { position: absolute; background: var(--green,#55863d); align-content: stretch; display: flex; height: 43px; align-items: center; justify-content: center; left: 496px; padding-inline: 24px; padding-block: 8px; border-radius: 18835.615px; top: 128px; }
+.benefits-layer-9 { word-break: break-word; display: flex; flex-direction: column; font-family: var(--mono); font-weight: 400; justify-content: center; line-height: 0; font-style: normal; position: relative; flex-shrink: 0; font-size: 22px; color: #fff; text-transform: uppercase; white-space: nowrap; }
+.benefits-layer-10 { line-height: 41.438px; }
+.benefits-layer-11 { position: absolute; background: var(--green,#55863d); align-content: stretch; display: flex; height: 43px; align-items: center; justify-content: center; left: 64px; padding-inline: 24px; padding-block: 8px; border-radius: 18835.615px; top: 18px; }
+.benefits-layer-12 { word-break: break-word; display: flex; flex-direction: column; font-family: var(--mono); font-weight: 400; justify-content: center; line-height: 0; font-style: normal; position: relative; flex-shrink: 0; font-size: 22px; color: #fff; text-transform: uppercase; white-space: nowrap; }
+.benefits-layer-13 { line-height: 41.438px; }
+.benefits-layer-14 { position: absolute; background: var(--green,#55863d); align-content: stretch; display: flex; height: 43px; align-items: center; justify-content: center; left: 973px; padding-inline: 24px; padding-block: 8px; border-radius: 18835.615px; top: 675px; }
+.benefits-layer-15 { word-break: break-word; display: flex; flex-direction: column; font-family: var(--mono); font-weight: 400; justify-content: center; line-height: 0; font-style: normal; position: relative; flex-shrink: 0; font-size: 22px; color: #fff; text-transform: uppercase; white-space: nowrap; }
+.benefits-layer-16 { line-height: 41.438px; }
+.benefits-layer-17 { position: absolute; background: var(--green,#55863d); align-content: stretch; display: flex; height: 43px; align-items: center; justify-content: center; left: 1009px; padding-inline: 24px; padding-block: 8px; border-radius: 18835.615px; top: 49px; }
+.benefits-layer-18 { word-break: break-word; display: flex; flex-direction: column; font-family: var(--mono); font-weight: 400; justify-content: center; line-height: 0; font-style: normal; position: relative; flex-shrink: 0; font-size: 22px; color: #fff; text-transform: uppercase; white-space: nowrap; }
+.benefits-layer-19 { line-height: 41.438px; }
+#preimushchestva { padding: 103px 69px 70px 68px; }
+
+.benefit-tag { transition: scale 210ms ease; }
+@media (hover: hover) {
+  .benefit-tag:hover { scale: 1.07; }
+}

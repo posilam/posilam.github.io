@@ -1,0 +1,11 @@
+#kak-rabotaem { --section-left: 0px; --section-width: 1440px; height: 1014px; margin-bottom: 45px; }
+.steps-layer-1 { word-break: break-word; position: absolute; font-family: var(--mono); font-weight: 400; line-height: normal; left: 39px; font-style: normal; color: #1a1a1a; font-size: 18px; text-align: justify; text-wrap: pretty; top: 52px; letter-spacing: -0.54px; white-space: nowrap; }
+.steps-layer-2 { word-break: break-word; position: absolute; font-family: var(--mono); font-weight: 400; line-height: normal; left: 55px; font-style: normal; color: #1a1a1a; font-size: 18px; text-align: justify; text-wrap: pretty; top: 64px; letter-spacing: -0.54px; white-space: nowrap; }
+.steps-layer-3 { position: absolute; display: flex; height: 275px; align-items: center; justify-content: center; left: 1408px; top: 567px; width: 0; }
+.steps-layer-4 { flex: none; rotate: 90deg; }
+.steps-layer-5 { height: 0; position: relative; width: 275px; }
+.steps-layer-6 { position: absolute; inset: -0.5px -0.18%; }
+.steps-layer-7 { display: block; max-width: none; width: 100%; height: 100%; }
+.steps-layer-8 { position: absolute; height: 29.5px; left: 745.5px; top: 1238.67px; width: 56.5px; }
+.steps-layer-9 { position: absolute; inset: -1.7% -0.89%; }
+.steps-layer-10 { display: block; max-width: none; width: 100%; height: 100%; }

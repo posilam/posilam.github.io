@@ -1,0 +1,75 @@
+html:has(.application-dialog[open]),
+html.lenis.lenis-stopped:has(.application-dialog[open]) {
+  overflow: hidden;
+  scrollbar-gutter: stable;
+}
+
+.application-dialog {
+  box-sizing: border-box;
+  width: min(490px, calc(100% - 32px));
+  max-width: none;
+  max-height: calc(100dvh - 32px);
+  margin: auto;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid #bdc9b8;
+  border-radius: 20px;
+  background: var(--paper);
+  color: var(--ink);
+  box-shadow: 0 16px 55px rgb(26 26 26 / 12%);
+}
+
+.application-dialog[open] { animation: application-in 200ms ease-out both; }
+.application-dialog::backdrop { background: rgb(26 26 26 / 32%); }
+.application-dialog[open]::backdrop { animation: application-shade 200ms ease-out both; }
+
+.application-dialog-scroll {
+  max-height: calc(100dvh - 34px);
+  padding: clamp(18px, 5vw, 32px);
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+
+.application-dialog-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.application-dialog-header h2 {
+  align-self: center;
+  font-size: clamp(18px, 4vw, 24px);
+  font-weight: 400;
+  line-height: 1.15;
+  text-transform: uppercase;
+}
+
+.application-dialog-close {
+  flex: 0 0 44px;
+  height: 44px;
+  border: 1px solid #b7c8b0;
+  border-radius: 50%;
+  color: var(--green);
+  display: grid;
+  place-items: center;
+  line-height: 1;
+}
+
+.application-dialog .application-form {
+  position: static;
+  left: auto;
+  top: auto;
+  width: 100%;
+}
+
+@keyframes application-in {
+  from { opacity: 0; transform: translateY(8px) scale(.99); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes application-shade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
