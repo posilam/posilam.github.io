@@ -92,12 +92,12 @@
     position: relative; inset: auto; width: auto; font-size: clamp(29px, 8.95vw, 46px); line-height: 1.02; letter-spacing: -.03em;
   }
   #o-nas .about-layer-2 { margin-left: 27%; }
-  #o-nas .about-layer-11 { order: 1; align-self: flex-end; }
+  #o-nas .about-layer-11 { order: 1; align-self: flex-start; margin-left: 27%; }
   #o-nas :is(.about-layer-4,.about-layer-5,.about-layer-8) { position: relative; inset: auto; width: auto; }
   #o-nas .about-layer-4 { order: 2; margin-top: 28px; max-width: 321px; font-size: 16px; }
-  #o-nas .about-layer-5 { order: 3; width: min(76%, 247px); align-self: center; margin: 15px 0 0 12%; font-size: 12px; }
+  #o-nas .about-layer-5 { order: 3; width: min(76%, 247px); align-self: flex-start; margin: 15px 0 0 27%; font-size: 12px; }
   .about-mobile-photo { display: block; order: 4; width: 100%; margin-top: 32px; aspect-ratio: 369 / 283; object-fit: cover; object-position: center; }
-  #o-nas .about-layer-8 { order: 5; margin: 12px 0 0 20%; text-align: left; }
+  #o-nas .about-layer-8 { order: 5; margin: 12px 0 0 27%; text-align: left; }
   #o-nas .about-layer-9 { font-size: 16px; }
   #o-nas .about-layer-10 { width: min(100%, 232px); font-size: 12px; }
 
