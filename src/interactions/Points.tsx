@@ -290,12 +290,14 @@ export function Points({ children }: { children: ReactNode }) {
     setCursor({ ...cursor, x, y });
   }
 
-  const points = [...(mobilePoints ?? originals), ...custom].filter(point => bounds[point.section]);
+  const points = [...(mobilePoints ?? originals), ...custom].filter(point =>
+    bounds[point.section] && (!point.image || point.originalNumber !== undefined),
+  );
   const position = (point: Point, axis: "x" | "y") => (
     axis === "x" ? bounds[point.section].left + bounds[point.section].width * point.x
       : bounds[point.section].top + bounds[point.section].height * point.y
   );
-  const numbered = points.filter(point => !point.image || point.originalNumber !== undefined).sort((a, b) => (
+  const numbered = points.sort((a, b) => (
     position(a, "y") - position(b, "y") || position(a, "x") - position(b, "x") || a.id.localeCompare(b.id)
   ));
   const numbers = new Map(numbered.map((point, index) => [point.id, mobilePoints || custom.length ? index + 1 : point.originalNumber]));
