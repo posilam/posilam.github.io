@@ -48,7 +48,7 @@ export function StoryCopy({ current, previous, animate }: { current: Copy; previ
   }, [entering]);
 
   return (
-    <div className="story-copy" data-scroll-reveal data-scroll-reveal-delay=".08">
+    <div className="story-copy">
       {previous && fading && (
         <div className="story-copy-content story-copy-outgoing" aria-hidden="true"
           onAnimationEnd={() => setFading(false)}>
