@@ -92,6 +92,7 @@ export function Points({ children }: { children: ReactNode }) {
     const pending = new Set(targets);
     const preference = matchMedia("(prefers-reduced-motion: reduce)");
     let observer: IntersectionObserver | null = null;
+    let sectionObserver: IntersectionObserver | null = null;
     const reveal = (target: HTMLElement) => {
       if (!pending.delete(target)) return;
       target.dataset.scrollRevealed = "true";
@@ -100,6 +101,7 @@ export function Points({ children }: { children: ReactNode }) {
     const revealAll = () => targets.forEach(reveal);
     const observe = () => {
       observer?.disconnect();
+      sectionObserver?.disconnect();
       if (preference.matches || !("IntersectionObserver" in window)) {
         revealAll();
         return;
@@ -110,6 +112,20 @@ export function Points({ children }: { children: ReactNode }) {
         });
       }, { threshold: .06, rootMargin: `0px 0px -${Math.round(window.innerHeight * .2)}px 0px` });
       pending.forEach(target => observer?.observe(target));
+
+      const sections = [...root.querySelectorAll<HTMLElement>(".design-section")];
+      sectionObserver = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          const section = entry.target as HTMLElement;
+          const visibleHeight = entry.intersectionRect.height;
+          const relevantHeight = Math.min(entry.boundingClientRect.height, window.innerHeight);
+          if (entry.isIntersecting && relevantHeight > 0 && visibleHeight / relevantHeight >= .6) {
+            targets.filter(target => section.contains(target)).forEach(reveal);
+            sectionObserver?.unobserve(section);
+          }
+        });
+      }, { threshold: Array.from({ length: 21 }, (_, index) => index / 20) });
+      sections.forEach(section => sectionObserver?.observe(section));
     };
     const revealPassed = () => {
       pending.forEach(target => {
@@ -122,6 +138,7 @@ export function Points({ children }: { children: ReactNode }) {
     preference.addEventListener("change", observe);
     return () => {
       observer?.disconnect();
+      sectionObserver?.disconnect();
       window.removeEventListener("resize", observe);
       window.removeEventListener("scroll", revealPassed);
       preference.removeEventListener("change", observe);
