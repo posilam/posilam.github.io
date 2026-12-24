@@ -14,16 +14,16 @@ export function Hero() {
   return (
     <section className="design-section" id="nachalo" aria-label="По силам">
         <Navigation />
-        <p className="hero-layer-9" data-node-id="1096:17995">ПО СИ<FlipGlyph>Л</FlipGlyph>АМ</p>
-        <div className="hero-layer-10" data-node-id="1096:17996">
+        <p className="hero-layer-9" data-scroll-reveal data-node-id="1096:17995">ПО СИ<FlipGlyph>Л</FlipGlyph>АМ</p>
+        <div className="hero-layer-10" data-scroll-reveal data-node-id="1096:17996">
           <div className="hero-layer-11">
             <img alt="" className="hero-layer-12" src={imgVector112} />
           </div>
         </div>
-        <div className="hero-layer-16" data-node-id="1096:18003" />
-        <p className="hero-layer-17" data-node-id="1096:18005">{`«По силам» — медиа-сервис, который помогает подобрать     новый вид спорта, справиться с сомнениями и сделать первый шаг без страха быть новичком.`}</p>
+        <div className="hero-layer-16" data-scroll-reveal data-node-id="1096:18003" />
+        <p className="hero-layer-17" data-scroll-reveal data-node-id="1096:18005">{`«По силам» — медиа-сервис, который помогает подобрать     новый вид спорта, справиться с сомнениями и сделать первый шаг без страха быть новичком.`}</p>
         <ApplicationDialog />
-        <div className="hero-visual">
+        <div className="hero-visual" data-scroll-reveal>
           <div className="hero-layer-1" data-node-id="1096:18022">
             <div className="hero-layer-2">
               <img alt="" className="hero-layer-3" src={imgVector512} />

@@ -25,7 +25,8 @@ export function StepCards() {
     <div ref={cards} id={id} className="step-cards" style={{ "--step-divider": `url(${asset("imgVector110.svg")})` } as React.CSSProperties}>
       {steps.map(({ title, description }, index) => (
         <button type="button" className="step-card" key={title} aria-pressed={selected === index}
-          data-active={active === index} onClick={() => setSelected(value => value === index ? null : index)}
+          data-active={active === index} data-scroll-reveal data-scroll-reveal-delay=".08"
+          onClick={() => setSelected(value => value === index ? null : index)}
           onPointerEnter={event => { if (event.pointerType === "mouse") setHovered(index); }}
           onPointerLeave={() => setHovered(null)}
           onFocus={event => { if (event.currentTarget.matches(":focus-visible")) setHovered(index); }}

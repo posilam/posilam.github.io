@@ -19,7 +19,7 @@ export function ContactPhotoWheel({ children }: { children: ReactNode }) {
   }, []);
 
   return (
-    <div className="contact-arc" aria-hidden="true">
+    <div className="contact-arc" data-scroll-reveal data-scroll-reveal-delay=".06" aria-hidden="true">
       <div className="contact-wheel" ref={wheel}>
         {slots.map(slot => {
           const index = ((slot + 4) % arcOrder.length + arcOrder.length) % arcOrder.length;

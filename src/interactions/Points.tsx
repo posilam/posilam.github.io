@@ -1,4 +1,4 @@
-import { useLayoutEffect, useRef, useState, type KeyboardEvent, type PointerEvent, type ReactNode } from "react";
+import { useEffect, useLayoutEffect, useRef, useState, type KeyboardEvent, type PointerEvent, type ReactNode } from "react";
 import { createPortal } from "react-dom";
 import { usePointTrails } from "./PointTrails";
 import { originalPoints } from "../pointsData";
@@ -71,6 +71,7 @@ export function Points({ children }: { children: ReactNode }) {
   const page = useRef<HTMLDivElement>(null);
   const trails = usePointTrails();
   const lastPoint = useRef<Point | null>(null);
+  const connectionTimeout = useRef<ReturnType<typeof window.setTimeout> | null>(null);
   const gesture = useRef<{ id: number; x: number; y: number; scrollX: number; scrollY: number } | null>(null);
   const [custom, setCustom] = useState<Point[]>([]);
   const [cursor, setCursor] = useState<{ section: string; x: number; y: number } | null>(null);
@@ -78,6 +79,54 @@ export function Points({ children }: { children: ReactNode }) {
   const [mobilePoints, setMobilePoints] = useState<Point[] | null>(null);
   const [sections, setSections] = useState<HTMLElement[]>([]);
   const [bounds, setBounds] = useState<Record<string, DOMRect>>({});
+
+  useEffect(() => () => {
+    if (connectionTimeout.current !== null) window.clearTimeout(connectionTimeout.current);
+    lastPoint.current = null;
+  }, []);
+
+  useEffect(() => {
+    const root = page.current;
+    if (!root) return;
+    const targets = [...root.querySelectorAll<HTMLElement>("[data-scroll-reveal]")];
+    const pending = new Set(targets);
+    const preference = matchMedia("(prefers-reduced-motion: reduce)");
+    let observer: IntersectionObserver | null = null;
+    const reveal = (target: HTMLElement) => {
+      if (!pending.delete(target)) return;
+      target.dataset.scrollRevealed = "true";
+      observer?.unobserve(target);
+    };
+    const revealAll = () => targets.forEach(reveal);
+    const observe = () => {
+      observer?.disconnect();
+      if (preference.matches || !("IntersectionObserver" in window)) {
+        revealAll();
+        return;
+      }
+      observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting && entry.intersectionRatio >= .06) reveal(entry.target as HTMLElement);
+        });
+      }, { threshold: .06, rootMargin: `0px 0px -${Math.round(window.innerHeight * .2)}px 0px` });
+      pending.forEach(target => observer?.observe(target));
+    };
+    const revealPassed = () => {
+      pending.forEach(target => {
+        if (target.getBoundingClientRect().bottom <= 0) reveal(target);
+      });
+    };
+    observe();
+    window.addEventListener("resize", observe);
+    window.addEventListener("scroll", revealPassed, { passive: true });
+    preference.addEventListener("change", observe);
+    return () => {
+      observer?.disconnect();
+      window.removeEventListener("resize", observe);
+      window.removeEventListener("scroll", revealPassed);
+      preference.removeEventListener("change", observe);
+    };
+  }, []);
 
   useLayoutEffect(() => {
     const root = page.current!;
@@ -102,6 +151,18 @@ export function Points({ children }: { children: ReactNode }) {
         };
       }) : null);
     };
+    const measureViewport = () => {
+      const next = Object.fromEntries(elements.map(element => [element.id, element.getBoundingClientRect()]));
+      setBounds(previous => {
+        const changed = elements.some(element => {
+          const before = previous[element.id];
+          const after = next[element.id];
+          return !before || before.left !== after.left || before.top !== after.top ||
+            before.width !== after.width || before.height !== after.height;
+        });
+        return changed ? next : previous;
+      });
+    };
     const observer = new ResizeObserver(measure);
     observer.observe(root);
     for (const element of elements) {
@@ -119,10 +180,12 @@ export function Points({ children }: { children: ReactNode }) {
     measure();
     media.addEventListener("change", measure);
     window.addEventListener("resize", measure);
+    window.addEventListener("scroll", measureViewport, { passive: true });
     return () => {
       observer.disconnect();
       media.removeEventListener("change", measure);
       window.removeEventListener("resize", measure);
+      window.removeEventListener("scroll", measureViewport);
     };
   }, []);
 
@@ -164,9 +227,15 @@ export function Points({ children }: { children: ReactNode }) {
       id: crypto.randomUUID(), section: section.id,
       x: (clientX - box.left) / box.width, y: (clientY - box.top) / box.height,
     };
+    if (connectionTimeout.current !== null) window.clearTimeout(connectionTimeout.current);
     if (lastPoint.current) trails.connect.current(lastPoint.current, next);
     lastPoint.current = next;
     setCustom(previous => [...previous, next]);
+    connectionTimeout.current = window.setTimeout(() => {
+      lastPoint.current = null;
+      trails.clearPreview.current();
+      connectionTimeout.current = null;
+    }, 1000);
     return true;
   }
 
@@ -232,6 +301,14 @@ export function Points({ children }: { children: ReactNode }) {
       }}>
       {createPortal(
         <svg ref={trails.layer} className="point-trails" aria-hidden="true">
+          <defs>
+            <mask id="point-trail-cutouts" maskUnits="userSpaceOnUse" x="0" y="0" width="100%" height="100%">
+              <rect x="0" y="0" width="100%" height="100%" fill="white" />
+              {points.map(point => (
+                <circle key={point.id} cx={position(point, "x")} cy={position(point, "y")} r="10" fill="black" />
+              ))}
+            </mask>
+          </defs>
           <line visibility="hidden" />
         </svg>,
         document.body,

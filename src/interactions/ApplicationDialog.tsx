@@ -10,7 +10,7 @@ export function ApplicationDialog() {
 
   return (
     <>
-      <button ref={trigger} type="button" className="hero-cta" aria-haspopup="dialog"
+      <button ref={trigger} type="button" className="hero-cta" data-scroll-reveal aria-haspopup="dialog"
         onClick={() => dialog.current?.showModal()}>ПОДОБРАТЬ ВАРИАНТЫ</button>
       {createPortal(
         <dialog ref={dialog} className="application-dialog" data-lenis-prevent aria-labelledby={title}

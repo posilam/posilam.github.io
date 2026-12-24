@@ -18,7 +18,7 @@ export function Navigation() {
   }, []);
 
   return (
-    <nav className="main-navigation" aria-label="Основная навигация">
+    <nav className="main-navigation" data-scroll-reveal aria-label="Основная навигация">
       <button ref={trigger} className="mobile-menu" type="button" aria-expanded={expanded} aria-controls="mobile-navigation"
         aria-haspopup="dialog" aria-label="Меню" onClick={() => { menu.current?.showModal(); setExpanded(true); }}>
         <span aria-hidden="true" />

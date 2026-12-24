@@ -12,19 +12,19 @@ const imgVector223 = asset("imgVector223.svg");
 export function Footer() {
   return (
     <footer className="design-section" id="kontakty" aria-label="Контакты">
-        <p className="footer-layer-1" data-node-id="1096:17932">ВАМ ПО СИ<FlipGlyph>Л</FlipGlyph>АМ</p>
-        <div className="footer-layer-3" data-node-id="1096:17938">
+        <p className="footer-layer-1" data-node-id="1096:17932" data-scroll-reveal>ВАМ ПО СИ<FlipGlyph>Л</FlipGlyph>АМ</p>
+        <div className="footer-layer-3" data-node-id="1096:17938" data-scroll-reveal data-scroll-reveal-delay=".05">
           <div className="footer-layer-4">
             <img alt="" loading="lazy" className="footer-layer-5" src={imgRectangle37} />
           </div>
         </div>
-        <nav className="footer-navigation" aria-label="Навигация в подвале">
+        <nav className="footer-navigation" data-scroll-reveal data-scroll-reveal-delay=".08" aria-label="Навигация в подвале">
           {navigationLinks.slice(0, 3).map(([label, id]) => <a key={id} href={`#${id}`}>{label}</a>)}
           <div className="footer-navigation-secondary">
             {navigationLinks.slice(3).map(([label, id]) => <a key={id} href={`#${id}`}>{label}</a>)}
           </div>
         </nav>
-        <div className="footer-layer-12" data-node-id="1098:272" data-name="Контакты — Auto Layout">
+        <div className="footer-layer-12" data-node-id="1098:272" data-name="Контакты — Auto Layout" data-scroll-reveal data-scroll-reveal-delay=".08">
           <a href="https://vk.ru/po_silamm" className="footer-layer-13" data-node-id="1096:17943">
             ВКОНТАКТЕ
           </a>

@@ -1,4 +1,3 @@
-import { useEffect, useRef } from "react";
 import { asset } from "../assets";
 import { FlipGlyph } from "../interactions/FlipGlyph";
 
@@ -15,58 +14,30 @@ const imgVector173 = asset("imgVector173.svg");
 const imgVector172 = asset("imgVector172.svg");
 
 export function About() {
-  const section = useRef<HTMLElement>(null);
-
-  useEffect(() => {
-    const element = section.current!;
-    const desktop = matchMedia("(min-width: 901px)");
-    function observe() {
-      element.dataset.intro = "waiting";
-      observer.disconnect();
-      observer.observe(element);
-    }
-    const observer = new IntersectionObserver(entries => {
-      for (const entry of entries) {
-        if (entry.intersectionRatio >= .12) {
-          element.dataset.intro = "shown";
-          if (!desktop.matches) observer.disconnect();
-        } else if (desktop.matches && !entry.isIntersecting) {
-          element.dataset.intro = "waiting";
-        }
-      }
-    }, { threshold: [0, .12] });
-    desktop.addEventListener("change", observe);
-    observe();
-    return () => {
-      desktop.removeEventListener("change", observe);
-      observer.disconnect();
-    };
-  }, []);
-
   return (
-    <section ref={section} className="design-section" id="o-nas" aria-label="Кто мы">
-        <p className="about-layer-1" data-intro-line="0" data-node-id="1096:17806">
+    <section className="design-section" id="o-nas" aria-label="Кто мы">
+        <p className="about-layer-1" data-scroll-reveal data-scroll-reveal-x="-32" data-node-id="1096:17806">
           Каждый КОГДА-то
         </p>
-        <p className="about-layer-2" data-intro-line="1" data-node-id="1096:17807">
+        <p className="about-layer-2" data-scroll-reveal data-scroll-reveal-x="32" data-scroll-reveal-delay=".05" data-node-id="1096:17807">
           НАЧИНАЛ
         </p>
-        <p className="about-layer-3" data-intro-line="2" data-node-id="1096:17808">
+        <p className="about-layer-3" data-scroll-reveal data-scroll-reveal-x="-32" data-scroll-reveal-delay=".1" data-node-id="1096:17808">
           С САМОГО НУЛЯ
         </p>
-        <p className="about-layer-4" data-intro-line="4" data-node-id="1096:17809">
+        <p className="about-layer-4" data-scroll-reveal data-scroll-reveal-y="15" data-scroll-reveal-delay=".15" data-node-id="1096:17809">
           НОВЫЙ СПОРТ — ЭТО НЕ ПРО ТО, ЧТО ВЫ УЖЕ УМЕЕТЕ, А ПРО ТО, ЧТО ВАМ ЕЩЕ ПРЕДСТОИТ ПОПРОБОВАТЬ
         </p>
-        <p className="about-layer-5" data-intro-line="5" data-node-id="1096:17811">
+        <p className="about-layer-5" data-scroll-reveal data-scroll-reveal-y="15" data-scroll-reveal-delay=".2" data-node-id="1096:17811">
           «По силам» — медиа-сервис, который помогает находить новые виды спорта и активного досуга, выбирать занятия под свои интересы и возможности и решаться попробовать их впервые.
         </p>
-        <p className="about-layer-6" data-node-id="1096:17812">
+        <p className="about-layer-6" data-scroll-reveal data-node-id="1096:17812">
           кто
         </p>
-        <p className="about-layer-7" data-node-id="1096:17813">
+        <p className="about-layer-7" data-scroll-reveal data-node-id="1096:17813">
           мы
         </p>
-        <div className="about-layer-8" data-node-id="1097:18070">
+        <div className="about-layer-8" data-scroll-reveal data-node-id="1097:18070">
           <p className="about-layer-9" data-node-id="1096:17810">
             БЫТЬ НОВИЧКОМ — НОРМАЛЬНО
           </p>
@@ -74,16 +45,16 @@ export function About() {
             Необязательно знать правила, иметь подготовку или сразу всё делать правильно
           </p>
         </div>
-        <p className="about-layer-11" data-intro-line="3" data-node-id="1096:17815">И ошибалс<FlipGlyph>я</FlipGlyph></p>
-        <img className="about-mobile-photo" src={asset("mobile/about.png")} alt="" loading="lazy" />
+        <p className="about-layer-11" data-scroll-reveal data-scroll-reveal-x="32" data-scroll-reveal-delay=".12" data-node-id="1096:17815">И ошибалс<FlipGlyph>я</FlipGlyph></p>
+        <img className="about-mobile-photo" data-scroll-reveal src={asset("mobile/about.png")} alt="" loading="lazy" />
         <div className="about-photos">
-        <div className="about-layer-12" data-node-id="1096:17816">
+        <div className="about-layer-12" data-node-id="1096:17816" data-scroll-reveal>
           <img alt="" loading="lazy" className="about-layer-13" src={imgRectangle30} />
         </div>
-        <div className="about-layer-14" data-node-id="1096:17817">
+        <div className="about-layer-14" data-node-id="1096:17817" data-scroll-reveal>
           <img alt="" loading="lazy" className="about-layer-15" src={imgRectangle31} />
         </div>
-        <div className="about-layer-16" data-node-id="1096:17818">
+        <div className="about-layer-16" data-node-id="1096:17818" data-scroll-reveal>
           <img alt="" loading="lazy" className="about-layer-17" src={imgRectangle32} />
         </div>
         <div className="about-layer-20" data-node-id="1096:17827">

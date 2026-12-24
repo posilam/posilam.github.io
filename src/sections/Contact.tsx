@@ -18,16 +18,16 @@ const imgEllipse101 = asset("imgEllipse101.svg");
 export function Contact() {
   return (
     <section className="design-section" id="kontakt" aria-label="Попробовать спорт">
-        <p className="contact-layer-1" data-node-id="1096:17895">
+        <p className="contact-layer-1" data-node-id="1096:17895" data-scroll-reveal>
           МЫ ПОМОЖЕМ НАЙТИ СПОРТ
         </p>
-        <p className="contact-layer-2" data-node-id="1096:17896">
+        <p className="contact-layer-2" data-node-id="1096:17896" data-scroll-reveal data-scroll-reveal-delay=".04">
           С КОТОРОГО
         </p>
-        <p className="contact-layer-3" data-node-id="1096:17897">
+        <p className="contact-layer-3" data-node-id="1096:17897" data-scroll-reveal data-scroll-reveal-delay=".08">
           НЕ СТРАШНО НАЧАТЬ
         </p>
-        <h2 className="contact-mobile-heading">
+        <h2 className="contact-mobile-heading" data-scroll-reveal>
           МЫ ПОМОЖЕМ НАЙТИ СПОРТ<br />
           С КОТОРОГО<br />
           НЕ СТРАШНО НАЧАТЬ
@@ -100,7 +100,7 @@ export function Contact() {
             </div>
           </div>
         </ContactPhotoWheel>
-        <div className="contact-layer-42" data-node-id="1096:17907">
+        <div className="contact-layer-42" data-node-id="1096:17907" data-scroll-reveal data-scroll-reveal-delay=".1">
           <div className="contact-layer-43">
             <ContactArrow />
           </div>

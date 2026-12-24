@@ -108,7 +108,7 @@ export function Gallery() {
       move(event.key === "ArrowLeft" ? -1 : 1);
     }}>
       {current ? <div className="story-slide" aria-live="polite">
-        <div className="story-photo" data-photo={current.photo} data-direction={direction < 0 ? "back" : "forward"}
+        <div className="story-photo" data-scroll-reveal data-scroll-reveal-delay=".06" data-photo={current.photo} data-direction={direction < 0 ? "back" : "forward"}
           data-no-point-mobile onPointerDown={startSwipe} onPointerUp={endSwipe} onPointerCancel={() => { swipe.current = null; }}>
           {outgoing !== undefined && (
             <div className="story-frame story-frame-outgoing" key={`out-${transition}`} data-sasha={outgoing === 244} aria-hidden="true">
@@ -125,13 +125,13 @@ export function Gallery() {
         </div>
         <StoryCopy key={transition} current={current} previous={outgoingCopy}
           animate={transition > 0 && !matchMedia("(prefers-reduced-motion: reduce)").matches} />
-        <p className="story-name" key={`name-${current.photo}`}>{current.name.slice(0, -1)}<FlipGlyph>{current.name.slice(-1)}</FlipGlyph><sup>{current.age}</sup></p>
+        <p className="story-name" data-scroll-reveal key={`name-${current.photo}`}>{current.name.slice(0, -1)}<FlipGlyph>{current.name.slice(-1)}</FlipGlyph><sup>{current.age}</sup></p>
       </div> : <p className="story-empty" role="status">В этой категории пока нет историй.</p>}
-      <div className="story-arrows" hidden={!current}>
+      <div className="story-arrows" data-scroll-reveal hidden={!current}>
         <button type="button" aria-label="Предыдущая история" onClick={() => move(-1)}><img alt="" src={asset("imgVector90.svg")} /></button>
         <button type="button" aria-label="Следующая история" onClick={() => move(1)}><img alt="" src={asset("imgVector49.svg")} /></button>
       </div>
-      <div className="story-categories" aria-label="Виды спорта">
+      <div className="story-categories" data-scroll-reveal aria-label="Виды спорта">
         {categories.map((name, value) => (
           <span key={name}>
             {value > 0 && <span aria-hidden="true" className="story-separator"> / </span>}
@@ -144,8 +144,8 @@ export function Gallery() {
           </span>
         ))}
       </div>
-      <p className="story-counter" aria-live="polite">(<i>{format(current ? index + 1 : 0)}/{format(selection.length)}</i>)</p>
-      <div className="story-thumbnails" ref={thumbnails} aria-label="Миниатюры историй">
+      <p className="story-counter" data-scroll-reveal aria-live="polite">(<i>{format(current ? index + 1 : 0)}/{format(selection.length)}</i>)</p>
+      <div className="story-thumbnails" data-scroll-reveal ref={thumbnails} aria-label="Миниатюры историй">
         {selection.map((story, position) => {
           const [width, height, left, top] = thumbnailCrops[story.photo] ?? [];
           const figmaWidth = [243, 245, 252, 250].includes(story.photo) ? "88px" : "87px";

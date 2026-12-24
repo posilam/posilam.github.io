@@ -55,7 +55,7 @@ button { border: 0; padding: 0; background: none; cursor: pointer; }
 }
 
 .point-trails { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 3; }
-.point-trails line { stroke: var(--green); stroke-width: 1; }
+.point-trails line { stroke: var(--green); stroke-width: 1; mask: url(#point-trail-cutouts); }
 .point-layer { position: absolute; inset: 0; pointer-events: none; z-index: 4; }
 .page-point {
   position: absolute;
@@ -247,6 +247,7 @@ button { border: 0; padding: 0; background: none; cursor: pointer; }
 .faq-mark[data-variant="3"] { margin-left: .27em; font-size: .636em; vertical-align: .52em; }
 .faq-answer { width: var(--section-width); margin-left: -43px; display: grid; grid-template-rows: 0fr; transition: grid-template-rows .3s ease; }
 .faq-item[data-open="true"] .faq-answer { grid-template-rows: 1fr; }
+.faq-answer { transition-timing-function: cubic-bezier(.22,.7,.25,1); }
 .faq-answer > div { overflow: hidden; }
 .faq-answer p { margin: 9px 0 28px 598px; font-size: 18px; letter-spacing: -.54px; max-width: 323px; }
 .faq-item:first-child .faq-answer p { margin-top: 19px; margin-bottom: 44px; }
@@ -256,6 +257,18 @@ button { border: 0; padding: 0; background: none; cursor: pointer; }
 .faq-photo[data-preframed="true"] { height: auto; }
 .faq-photo[data-preframed="true"] img { position: static; width: 100%; height: auto; }
 .faq-item:first-child .faq-photo img { object-position: center 46%; }
+
+[data-scroll-reveal] {
+  opacity: 0;
+  transform: translate3d(0, 24px, 0);
+  transition: opacity 850ms cubic-bezier(.22,.7,.25,1), transform 850ms cubic-bezier(.22,.7,.25,1);
+  will-change: opacity, transform;
+}
+[data-scroll-reveal][data-scroll-revealed="true"] { opacity: 1; transform: translate3d(0, 0, 0); }
+@media (prefers-reduced-motion: reduce) {
+  [data-scroll-reveal] { opacity: 1 !important; transform: none !important; transition: none !important; }
+  .faq-answer { transition: none; }
+}
 
 .application-form { position: absolute; left: 494px; top: 696px; width: 472px; display: grid; gap: 16px; font: 400 18px/1.3 var(--system); }
 .field { display: grid; gap: 5px; }

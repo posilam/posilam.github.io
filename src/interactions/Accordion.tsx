@@ -10,23 +10,23 @@ const questions = [
 ];
 
 export function Accordion() {
-  const [open, setOpen] = useState<number[]>([0]);
+  const [open, setOpen] = useState<number | null>(0);
   return (
     <>
-      <h2 className="faq-heading">Ладно, но есть одно но..</h2>
+      <h2 className="faq-heading" data-scroll-reveal>Ладно, но есть одно но..</h2>
       <div className="faq-list">
         {questions.map(([question, answer, photo, description], index) => {
-          const expanded = open.includes(index);
+          const expanded = open === index;
           const id = `faq-answer-${index}`;
           const split = question.lastIndexOf(" ") + 1;
           return (
-            <article key={question} className="faq-item" data-open={expanded}
+            <article key={question} className="faq-item" data-open={expanded} data-scroll-reveal data-scroll-reveal-delay=".06"
               style={{ borderImageSource: `url(${asset(`imgVector${[31, 32, 33, 31][index]}.svg`)})` }}>
               <div className="faq-row">
                 <span className="faq-number" aria-hidden="true">0{index + 1}</span>
                 <h3>
                   <button type="button" aria-expanded={expanded} aria-controls={id} aria-label={`${question}?`} onClick={() => {
-                    setOpen(current => current.includes(index) ? current.filter(i => i !== index) : [...current, index]);
+                    setOpen(current => current === index ? null : index);
                   }}>
                     {russianText(question).slice(0, split)}
                     <span className="faq-ending">

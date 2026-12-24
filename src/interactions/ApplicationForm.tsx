@@ -67,7 +67,7 @@ export function ApplicationForm({ source }: { source: "modal" | "footer" }) {
 
   if (state === "success") {
     return (
-      <div className="application-form application-confirmation">
+      <div className="application-form application-confirmation" data-scroll-reveal={source === "footer" ? "" : undefined} data-scroll-reveal-delay={source === "footer" ? ".12" : undefined}>
         <h3 ref={confirmation} tabIndex={-1}>Начало положено!</h3>
         <p>Скоро на вашей почте будет подборка занятий по душе и по силам.</p>
       </div>
@@ -75,7 +75,7 @@ export function ApplicationForm({ source }: { source: "modal" | "footer" }) {
   }
 
   return (
-    <form className="application-form" onSubmit={submit} noValidate aria-busy={state === "sending"}>
+    <form className="application-form" data-scroll-reveal={source === "footer" ? "" : undefined} data-scroll-reveal-delay={source === "footer" ? ".12" : undefined} onSubmit={submit} noValidate aria-busy={state === "sending"}>
       <div className="field">
         <label htmlFor={`${id}-email`}>Ваша почта</label>
         <input id={`${id}-email`} name="email" type="email" autoComplete="email" readOnly={state === "sending"} required

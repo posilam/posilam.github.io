@@ -30,6 +30,7 @@
 
 @media (min-width: 901px) {
   #nachalo {
+    margin-bottom: max(25px, calc(var(--athlete-anchor-y) - .3871 * var(--athlete-width) + 1.0839 * var(--athlete-reference-width) - var(--hero-height) - 31px));
     min-height: 460px;
     overflow: clip visible;
     --athlete-clearance: 2px;
